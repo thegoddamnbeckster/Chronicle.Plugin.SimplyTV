@@ -1,0 +1,24 @@
+﻿# Chronicle.Plugin.SimplyTV
+
+Metadata provider plugin for **Simply.tv**.
+
+## Design Document
+
+Full design documentation:
+[docs/plugins/PLUGIN_SIMPLYTV.md](https://github.com/thegoddamnbeckster/Chronicle/blob/develop/docs/plugins/PLUGIN_SIMPLYTV.md)
+
+## Supported Media Types
+
+`tv`, `tv_schedule`
+
+## Quick Start
+
+1. `dotnet build`
+2. Copy `Chronicle.Plugin.SimplyTV.dll` to your Chronicle `plugins/active/` directory
+3. Restart Chronicle
+4. Navigate to **Settings -> Plugins -> Simply.tv**
+5. Configure required settings (see design doc)
+
+## License
+
+MIT
